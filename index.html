@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW Automatic Transmissions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-bmw">BMW</span>
+      <span class="nav__logo-sep">|</span>
+      <span class="nav__logo-label">Automatic Transmissions</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#systems">Systems</a></li>
+      <li><a href="#technology">Technology</a></li>
+      <li><a href="#models">Models</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a href="#systems" class="btn btn--outline">Explore</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Engineering Excellence</p>
+      <h1 class="hero__title">
+        Shift into<br />
+        <span class="hero__title--accent">perfection.</span>
+      </h1>
+      <p class="hero__sub">
+        BMW's automatic transmissions redefine what it means to connect<br class="desktop-only" />
+        driver and machine — seamless, intelligent, precise.
+      </p>
+      <div class="hero__actions">
+        <a href="#systems" class="btn btn--primary">Discover Systems</a>
+        <a href="#technology" class="btn btn--ghost">How It Works</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </section>
+
+  <!-- STAT BAR -->
+  <section class="stats">
+    <div class="stats__item">
+      <span class="stats__number">8</span>
+      <span class="stats__label">Speed ZF Gearbox</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">0.2s</span>
+      <span class="stats__label">Shift Response Time</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">97%</span>
+      <span class="stats__label">Transmission Efficiency</span>
+    </div>
+    <div class="stats__divider"></div>
+    <div class="stats__item">
+      <span class="stats__number">50+</span>
+      <span class="stats__label">Years of Refinement</span>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="overview" id="overview">
+    <div class="container">
+      <div class="overview__text">
+        <p class="section-eyebrow">Overview</p>
+        <h2 class="section-title">Built for those<br />who demand more.</h2>
+        <p class="section-body">
+          BMW automatic transmissions are engineered at the intersection of driver intuition and computational precision. Every gear change is calculated in milliseconds, adapting to road conditions, throttle input, and driving mode.
+        </p>
+        <p class="section-body">
+          From the iconic 3 Series to the flagship 7 Series, the same philosophy drives every shift: effortless performance, never compromise.
+        </p>
+      </div>
+      <div class="overview__visual">
+        <div class="gear-diagram">
+          <div class="gear-diagram__ring gear-diagram__ring--outer">
+            <div class="gear-diagram__tick" style="--i:0"></div>
+            <div class="gear-diagram__tick" style="--i:1"></div>
+            <div class="gear-diagram__tick" style="--i:2"></div>
+            <div class="gear-diagram__tick" style="--i:3"></div>
+            <div class="gear-diagram__tick" style="--i:4"></div>
+            <div class="gear-diagram__tick" style="--i:5"></div>
+            <div class="gear-diagram__tick" style="--i:6"></div>
+            <div class="gear-diagram__tick" style="--i:7"></div>
+          </div>
+          <div class="gear-diagram__ring gear-diagram__ring--mid"></div>
+          <div class="gear-diagram__core">
+            <span class="gear-diagram__label">8-Speed</span>
+            <span class="gear-diagram__sublabel">ZF 8HP</span>
+          </div>
+          <div class="gear-diagram__dot" style="--angle:30deg"></div>
+          <div class="gear-diagram__dot" style="--angle:120deg"></div>
+          <div class="gear-diagram__dot" style="--angle:220deg"></div>
+          <div class="gear-diagram__dot" style="--angle:310deg"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SYSTEMS -->
+  <section class="systems" id="systems">
+    <div class="container">
+      <p class="section-eyebrow center">Transmission Systems</p>
+      <h2 class="section-title center">Two paths.<br />One standard.</h2>
+      <div class="systems__grid">
+
+        <div class="card card--featured">
+          <div class="card__badge">Flagship</div>
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M24 4v8M24 36v8M4 24h8M36 24h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">ZF 8HP Steptronic</h3>
+          <p class="card__desc">
+            The gold standard. Eight precisely engineered ratios deliver spirited acceleration and exceptional fuel economy in a single seamless package.
+          </p>
+          <ul class="card__specs">
+            <li><span>Speeds</span><strong>8</strong></li>
+            <li><span>Torque Capacity</span><strong>900 Nm</strong></li>
+            <li><span>Shift Time</span><strong>200 ms</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Steptronic Sport</h3>
+          <p class="card__desc">
+            Performance-focused tuning with paddle shifters. Manual override gives the driver command while the system stands ready to intervene.
+          </p>
+          <ul class="card__specs">
+            <li><span>Speeds</span><strong>8</strong></li>
+            <li><span>Mode</span><strong>Sport / Manual</strong></li>
+            <li><span>Paddles</span><strong>Included</strong></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 40L24 8l16 32H8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M14 30h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">xDrive Integration</h3>
+          <p class="card__desc">
+            Seamlessly paired with BMW's intelligent all-wheel-drive system, distributing torque between axles within milliseconds of detecting slip.
+          </p>
+          <ul class="card__specs">
+            <li><span>Drive</span><strong>All-Wheel</strong></li>
+            <li><span>Response</span><strong>&lt; 100 ms</strong></li>
+            <li><span>Modes</span><strong>5 Drive Modes</strong></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY -->
+  <section class="technology" id="technology">
+    <div class="container">
+      <div class="technology__header">
+        <p class="section-eyebrow">Technology</p>
+        <h2 class="section-title">Intelligence in<br />every gear.</h2>
+      </div>
+      <div class="technology__steps">
+
+        <div class="step">
+          <div class="step__number">01</div>
+          <div class="step__content">
+            <h3>Predictive Shift Logic</h3>
+            <p>Onboard sensors read throttle position, road gradient, and lateral G-forces. The ECU selects the optimal gear before the driver consciously requests it.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__number">02</div>
+          <div class="step__content">
+            <h3>Torque Converter Lock-Up</h3>
+            <p>A multi-disc wet clutch replaces the traditional torque converter in certain modes, eliminating slip and delivering near-mechanical efficiency above 50 km/h.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__number">03</div>
+          <div class="step__content">
+            <h3>Launch Control</h3>
+            <p>In Sport mode, the system holds engine RPM at peak torque output while managing clutch engagement for a perfectly repeatable standing start every time.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step__number">04</div>
+          <div class="step__content">
+            <h3>Thermal Management</h3>
+            <p>An integrated heat exchanger keeps fluid temperature within optimal bounds, preserving shift quality and hardware longevity even under sustained track conditions.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELS -->
+  <section class="models" id="models">
+    <div class="container">
+      <p class="section-eyebrow center">Models</p>
+      <h2 class="section-title center">Find your series.</h2>
+      <div class="models__grid">
+
+        <div class="model-card">
+          <div class="model-card__series">3 Series</div>
+          <div class="model-card__visual">
+            <div class="model-card__silhouette model-card__silhouette--3"></div>
+          </div>
+          <div class="model-card__info">
+            <p class="model-card__trans">8-Speed Steptronic</p>
+            <p class="model-card__detail">The benchmark sport sedan. Balanced, precise, alive.</p>
+          </div>
+        </div>
+
+        <div class="model-card model-card--highlight">
+          <div class="model-card__series">5 Series</div>
+          <div class="model-card__visual">
+            <div class="model-card__silhouette model-card__silhouette--5"></div>
+          </div>
+          <div class="model-card__info">
+            <p class="model-card__trans">8-Speed Steptronic Sport</p>
+            <p class="model-card__detail">Executive dynamics. Effortless authority on every road.</p>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div class="model-card__series">7 Series</div>
+          <div class="model-card__visual">
+            <div class="model-card__silhouette model-card__silhouette--7"></div>
+          </div>
+          <div class="model-card__info">
+            <p class="model-card__trans">8-Speed Steptronic + xDrive</p>
+            <p class="model-card__detail">Flagship refinement. Power delivered without a hint of effort.</p>
+          </div>
+        </div>
+
+        <div class="model-card">
+          <div class="model-card__series">M Series</div>
+          <div class="model-card__visual">
+            <div class="model-card__silhouette model-card__silhouette--m"></div>
+          </div>
+          <div class="model-card__info">
+            <p class="model-card__trans">M Steptronic w/ Drivelogic</p>
+            <p class="model-card__detail">8 speeds, 3 shift programs, zero compromises.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__bmw">BMW</span>
+        <p class="footer__tagline">The Ultimate Driving Machine</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#overview">Overview</a>
+        <a href="#systems">Systems</a>
+        <a href="#technology">Technology</a>
+        <a href="#models">Models</a>
+      </nav>
+      <p class="footer__copy">&copy; 2026 BMW Transmissions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
